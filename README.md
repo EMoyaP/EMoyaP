@@ -75,10 +75,10 @@
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/EMoyaP/BMW-E87-iDrive">🚘 BMW E87 iDrive</a></h3>
-      <p>Independent Android infotainment application for a BMW E87 head unit, validated on Rockchip RK3326/API 30 hardware and run as a normal app inside the OEM launcher. Version 1.24.2 combines an OEM-inspired 1280×720 UI, GPS-backed speed, offline road-limit matching with DGT and OpenStreetMap priority, national DGT fixed/section-camera and INVIVE inventories, and an official Alicante diesel-price seed. Its passive USB toolkit records available sources and can opt in to GPS-coordinate logging for reproducible head-unit QA, without transmitting CAN or writing UART. Updates are local-first, scoped and independently traceable; emulator route QA covers GPS, limits, camera panels and fuel-seed behaviour.</p>
+      <p>Independent Android infotainment application for a BMW E87 head unit, validated on Rockchip RK3326/API 30 hardware and run as a normal app inside the OEM launcher. Version 2.0.37 combines an OEM-inspired 1280×720 UI, GPS-backed speed, local road-limit continuity, DGT/OpenStreetMap priority, national DGT fixed/section-camera and INVIVE inventories, plus offline seed provenance. Its passive USB toolkit records available sources without transmitting CAN or writing UART. Updates are local-first, scoped and independently traceable; emulator route QA covers GPS, limits, camera panels and fuel-seed behaviour.</p>
       <p>
         <img src="https://img.shields.io/badge/Android_API_30--35-Java-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android API 30 to 35 and Java">
-        <img src="https://img.shields.io/badge/Version-1.24.2-8B5CF6?style=flat-square" alt="Version 1.24.2">
+        <img src="https://img.shields.io/badge/Version-2.0.37-8B5CF6?style=flat-square" alt="Version 2.0.37">
         <img src="https://img.shields.io/badge/Jancar-Read_only_adapter-2563EB?style=flat-square" alt="Read-only Jancar adapter">
         <img src="https://img.shields.io/badge/Automotive-Passive_diagnostics-2563EB?style=flat-square" alt="Passive automotive diagnostics">
         <img src="https://img.shields.io/badge/Safety-No_CAN_writes-A3E635?style=flat-square" alt="No CAN writes">
@@ -86,6 +86,18 @@
         <a href="https://github.com/EMoyaP/BMW-E87-iDrive/releases"><img src="https://img.shields.io/badge/APK-Latest_release-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Download the latest iDrive APK"></a>
       </p>
       <p><sub>Independent, non-commercial project; not affiliated with or endorsed by BMW AG. BMW, iDrive, the BMW emblem and model designations belong to their respective rights holders. See the repository <a href="https://github.com/EMoyaP/BMW-E87-iDrive/blob/main/NOTICE.md">notices and attributions</a>.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/EMoyaP/Nemotron-Portable">🧠 Nemotron Portable</a></h3>
+      <p>Portable local-inference launcher for NVIDIA Nemotron 3.5 Bolt E4B on Windows x64 and Raspberry Pi/Linux ARM64. It keeps model weights on removable storage, exposes a localhost OpenAI-compatible API and validates the official model checksum during updates. The package is designed for privacy-first offline use after the initial download.</p>
+      <p>
+        <img src="https://img.shields.io/badge/LLM-Nemotron_3.5_Bolt-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron">
+        <img src="https://img.shields.io/badge/Local_inference-Windows_%26_ARM64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows and ARM64">
+        <img src="https://img.shields.io/badge/API-OpenAI_compatible-412991?style=flat-square" alt="OpenAI compatible API">
+        <img src="https://img.shields.io/badge/Privacy-Offline_after_setup-A3E635?style=flat-square" alt="Offline after setup">
+      </p>
     </td>
   </tr>
   <tr>
