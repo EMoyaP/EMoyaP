@@ -90,14 +90,39 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/EMoyaP/Nemotron-Portable">🧠 Nemotron Portable</a></h3>
-      <p>Portable local-inference launcher for NVIDIA Nemotron 3.5 Bolt E4B on Windows x64 and Raspberry Pi/Linux ARM64. It keeps model weights on removable storage, exposes a localhost OpenAI-compatible API and validates the official model checksum during updates. The package is designed for privacy-first offline use after the initial download.</p>
+      <h3>🧠 UGIA — Local AI product family</h3>
+      <p>Three independent product directions focused on privacy-first, offline AI and model interoperability. Source trees are available in the branches linked below while the independent GitHub repositories are being prepared.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMoyaP/Nemotron-Portable/tree/main">UGIA Portable</a></h3>
+      <p><img src="https://raw.githubusercontent.com/EMoyaP/Nemotron-Portable/main/chat/logo.svg" width="100" alt="UGIA Portable USB logo"></p>
+      <p>Portable local conversation on Windows and Raspberry Pi/Linux ARM64. USB-based model storage, hardware-aware launcher, local chat and history, no autonomous agents. Nemotron and Bonsai model options remain supported by the existing launchers, subject to runtime validation.</p>
+      <p><strong>Status:</strong> updated source; platform validation pending.</p>
       <p>
-        <img src="https://img.shields.io/badge/LLM-Nemotron_3.5_Bolt-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron">
-        <img src="https://img.shields.io/badge/Local_inference-Windows_%26_ARM64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows and ARM64">
-        <img src="https://img.shields.io/badge/API-OpenAI_compatible-412991?style=flat-square" alt="OpenAI compatible API">
+        <img src="https://img.shields.io/badge/Local_AI-Windows_%26_ARM64-278C79?style=flat-square" alt="Windows and ARM64">
         <img src="https://img.shields.io/badge/Privacy-Offline_after_setup-A3E635?style=flat-square" alt="Offline after setup">
       </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/EMoyaP/Nemotron-Portable/tree/ugia-studio">UGIA Studio</a></h3>
+      <p><img src="https://raw.githubusercontent.com/EMoyaP/Nemotron-Portable/ugia-studio/static/logo.svg" width="100" alt="UGIA Studio monitor logo"></p>
+      <p>Local AI workstation for Windows: conversation, project context and persistent history in the current MVP. Advanced agentic development, tool permissions, multimodal generation, voice and model resource management are planned.</p>
+      <p><strong>Status:</strong> MVP; inference and hardware validation pending.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-SQLite_%C2%B7_llama.cpp-6479DF?style=flat-square" alt="Python and local inference">
+        <img src="https://img.shields.io/badge/Roadmap-Agentic_%26_Multimodal-8B5CF6?style=flat-square" alt="Agentic and multimodal roadmap">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/EMoyaP/Nemotron-Portable/tree/ugia-movil">UGIA Móvil</a></h3>
+      <p><img src="https://raw.githubusercontent.com/EMoyaP/Nemotron-Portable/ugia-movil/assets/logo.svg" width="100" alt="UGIA Movil smartphone logo"></p>
+      <p>Native Android prototype for private, on-device conversation. Local GGUF model selection and a branded Android interface, with no Internet permission or autonomous agents. ARM64 inference, model optimization and conversation history are planned.</p>
+      <p><strong>Status:</strong> initial prototype; inference engine and APK validation pending.</p>
+      <p><img src="https://img.shields.io/badge/Android-Java-0891B2?style=flat-square&logo=android&logoColor=white" alt="Android and Java"> <img src="https://img.shields.io/badge/Privacy-On_device_design-A3E635?style=flat-square" alt="On-device design"></p>
     </td>
   </tr>
   <tr>
