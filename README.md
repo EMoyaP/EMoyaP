@@ -74,6 +74,17 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3><a href="https://github.com/EMoyaP/UGmusic">🎧 UGmusic</a></h3>
+      <p>A portable, always-on-top Spotify controller for Windows. Built in Rust, it uses WASAPI to isolate Spotify’s audio and drives five real-time visualizers with colors sampled from the album cover. Listening history and favorites stay in memory until the app closes.</p>
+      <p>
+        <a href="https://github.com/EMoyaP/UGmusic/releases/latest/download/UGmusic.exe"><img src="https://img.shields.io/badge/Windows_x64-Download_EXE-FFC1AB?style=flat-square" alt="Download UGmusic for Windows x64"></a>
+        <a href="https://github.com/EMoyaP/UGmusic/releases/latest"><img src="https://img.shields.io/github/v/release/EMoyaP/UGmusic?style=flat-square&amp;label=release&amp;color=8B5CF6" alt="Latest release"></a>
+        <img src="https://img.shields.io/badge/Rust-WASAPI-151520?style=flat-square&amp;logo=rust" alt="Rust and WASAPI">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/EMoyaP/BMW-E87-iDrive">🚘 BMW E87 iDrive</a></h3>
       <p>Independent Android infotainment application for a BMW E87 head unit, validated on Rockchip RK3326/API 30 hardware and run as a normal app inside the OEM launcher. Version 2.0.37 combines an OEM-inspired 1280×720 UI, GPS-backed speed, local road-limit continuity, DGT/OpenStreetMap priority, national DGT fixed/section-camera and INVIVE inventories, plus offline seed provenance. Its passive USB toolkit records available sources without transmitting CAN or writing UART. Updates are local-first, scoped and independently traceable; emulator route QA covers GPS, limits, camera panels and fuel-seed behaviour.</p>
       <p>
